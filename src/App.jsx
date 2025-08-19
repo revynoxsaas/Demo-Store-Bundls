@@ -37,7 +37,7 @@ function App() {
   }, []);
 
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.open('https://apps.shopify.com/bundls?st_source=autocomplete&surface_detail=autocomplete_apps', '_blank')
   };
 
   const formatTimeFull = (seconds) => {

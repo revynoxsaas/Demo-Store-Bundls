@@ -8,7 +8,7 @@ function Header({ brandWorksLogo, scrollToTop }) {
           <img 
             src={brandWorksLogo}
             alt="BrandWorks Worldwide" 
-            className="h-10"
+            className="h-14 md:h-16"
           />
         </div>
         <nav className="hidden md:flex space-x-6">
@@ -19,7 +19,7 @@ function Header({ brandWorksLogo, scrollToTop }) {
           <a href="#pricing" className="text-gray-600 hover:text-gray-900">Pricing</a>
         </nav>
         <button 
-          onClick={scrollToTop}
+          onClick={() => window.open('https://apps.shopify.com/bundls?st_source=autocomplete&surface_detail=autocomplete_apps', '_blank')}
           className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors"
         >
           Get Started

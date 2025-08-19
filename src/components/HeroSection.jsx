@@ -18,7 +18,7 @@ function HeroSection({ scrollToTop }) {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <button 
-            onClick={scrollToTop}
+            onClick={() => window.open('https://apps.shopify.com/bundls?st_source=autocomplete&surface_detail=autocomplete_apps', '_blank')}
             className="bg-white text-green-800 px-8 py-3 text-lg rounded-lg font-semibold hover:bg-gray-100 transition-colors free-trial-btn"
           >
             Start Free Trial

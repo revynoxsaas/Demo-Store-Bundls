@@ -216,7 +216,7 @@ function AppInterfaceSection({ scrollToTop }) {
             See how easy it is to manage discount campaigns with our intuitive Shopify app interface.
           </p>
           <button
-            onClick={scrollToTop}
+            onClick={() => window.open('https://apps.shopify.com/bundls?st_source=autocomplete&surface_detail=autocomplete_apps', '_blank')}
             className="bg-blue-600 text-white px-8 py-3 text-lg rounded-lg font-semibold hover:bg-blue-700 transition-colors"
           >
             Start Free Trial
