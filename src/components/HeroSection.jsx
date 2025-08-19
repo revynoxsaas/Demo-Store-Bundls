@@ -3,7 +3,7 @@ import { Zap } from 'lucide-react';
 
 function HeroSection({ scrollToTop }) {
   return (
-    <section className="py-20 bg-green-800 text-white">
+    <section className="py-20 bg-green-800 text-white green-bg">
       <div className="container mx-auto px-4 text-center">
         <div className="inline-flex items-center bg-gray-800 text-white px-3 py-1 rounded-full text-sm mb-4">
           <Zap className="w-4 h-4 mr-1" />
@@ -19,13 +19,13 @@ function HeroSection({ scrollToTop }) {
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <button 
             onClick={scrollToTop}
-            className="bg-white text-green-800 px-8 py-3 text-lg rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+            className="bg-white text-green-800 px-8 py-3 text-lg rounded-lg font-semibold hover:bg-gray-100 transition-colors free-trial-btn"
           >
             Start Free Trial
           </button>
-          <button className="border-2 border-white text-white px-8 py-3 text-lg rounded-lg font-semibold hover:bg-white hover:text-green-800 transition-colors">
+          {/* <button className="border-2 border-white text-black px-8 py-3 text-lg rounded-lg font-semibold hover:bg-white hover:text-green-800 transition-colors view-demo-btn">
             View Demo
-          </button>
+          </button> */}
         </div>
       </div>
     </section>

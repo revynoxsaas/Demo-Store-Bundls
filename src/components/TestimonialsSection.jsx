@@ -145,7 +145,7 @@ function TestimonialsSection() {
           <div className="flex justify-center items-center space-x-4 mt-8">
             <button
               onClick={prevSlide}
-              className="bg-white/80 border border-white/50 p-2 rounded-full hover:bg-white hover:shadow-md transition-all duration-200"
+              className="bg-white/80 border border-white/50 p-2 rounded-full hover:bg-white hover:shadow-md transition-all duration-200 carousel-prev-btn"
               aria-label="Previous testimonials"
             >
               <ChevronLeft className="w-5 h-5 text-gray-600" />
@@ -169,7 +169,7 @@ function TestimonialsSection() {
 
             <button
               onClick={nextSlide}
-              className="bg-white/80 border border-white/50 p-2 rounded-full hover:bg-white hover:shadow-md transition-all duration-200"
+              className="bg-white/80 border border-white/50 p-2 rounded-full hover:bg-white hover:shadow-md transition-all duration-200 carousel-next-btn"
               aria-label="Next testimonials"
             >
               <ChevronRight className="w-5 h-5 text-gray-600" />

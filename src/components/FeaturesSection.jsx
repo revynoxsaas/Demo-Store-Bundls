@@ -3,7 +3,7 @@ import { Gift, TrendingUp, Clock, Check } from 'lucide-react';
 
 function FeaturesSection() {
   return (
-    <section id="features" className="py-20 bg-green-800 text-white">
+    <section id="features" className="py-20 green-bg text-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl font-bold mb-4">Everything You Need to Boost Sales</h2>

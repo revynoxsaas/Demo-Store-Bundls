@@ -23,7 +23,7 @@ import CTASection from './components/CTASection';
 import Footer from './components/Footer';
 
 // Placeholder images
-const brandWorksLogo = "https://via.placeholder.com/200x60/059669/ffffff?text=BrandWorks";
+const brandWorksLogo = "/BrandWorksLogo.png";
 
 function App() {
   const [timeLeft, setTimeLeft] = useState(43200); // 12 hours in seconds

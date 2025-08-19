@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Monitor, Gauge, MousePointer, Settings, Clock, Check } from 'lucide-react';
 
-const appDashboard = "https://via.placeholder.com/800x600/f3f4f6/374151?text=App+Dashboard";
-const appStrategy = "https://via.placeholder.com/800x600/f3f4f6/374151?text=Strategy+Selection";
+const appDashboard = "../Dashboard.png";
+const appStrategy = "../DiscountStrategy.png";
 
 function AppInterfaceSection({ scrollToTop }) {
   const [activeTab, setActiveTab] = useState('dashboard');
@@ -57,31 +57,30 @@ function AppInterfaceSection({ scrollToTop }) {
         {/* App Screenshots */}
         <div className="max-w-6xl mx-auto">
           <div className="w-full">
-            <div className="flex justify-center mb-8">
-              <div className="bg-gray-100 rounded-lg p-1 flex">
-                <button 
+
+            <div className="flex justify-center mb-8 gap-2">
+              <div className="bg-gray-200 rounded-full p-1 flex gap-1">
+                <button
                   onClick={() => setActiveTab('dashboard')}
-                  className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
-                    activeTab === 'dashboard' 
-                      ? 'bg-white shadow-sm text-gray-900' 
-                      : 'text-gray-600 hover:text-gray-900'
-                  }`}
+                  className={`px-4 py-2 rounded-full text-sm font-medium transition-colors analytics-btn ${activeTab === 'dashboard'
+                      ? 'bg-white shadow-sm text-gray-900'
+                      : 'text-gray-600 hover:text-gray-900 hover:bg-gray-100'
+                    }`}
                 >
                   Analytics Dashboard
                 </button>
-                <button 
+                <button
                   onClick={() => setActiveTab('strategy')}
-                  className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
-                    activeTab === 'strategy' 
-                      ? 'bg-white shadow-sm text-gray-900' 
-                      : 'text-gray-600 hover:text-gray-900'
-                  }`}
+                  className={`px-4 py-2 rounded-full text-sm font-medium transition-colors strategy-btn ${activeTab === 'strategy'
+                      ? 'bg-white shadow-sm text-gray-900'
+                      : 'text-gray-600 hover:text-gray-900 hover:bg-gray-100'
+                    }`}
                 >
                   Discount Strategy
                 </button>
               </div>
             </div>
-            
+
             <div className="relative overflow-visible">
               {/* Laptop Mockup */}
               <div className="relative mx-auto">
@@ -102,7 +101,7 @@ function AppInterfaceSection({ scrollToTop }) {
                     </div>
                     {/* App Screenshot */}
                     <div className="bg-white rounded-b-lg overflow-hidden">
-                      <img 
+                      <img
                         src={activeTab === 'dashboard' ? appDashboard : appStrategy}
                         alt={activeTab === 'dashboard' ? "Bundls App Dashboard" : "Bundls App Strategy"}
                         className="w-full h-auto"
@@ -133,7 +132,7 @@ function AppInterfaceSection({ scrollToTop }) {
                   <p className="text-gray-600 text-sm">Seamlessly integrated into your Shopify admin - no external logins or confusing interfaces</p>
                 </div>
               </div>
-              
+
               <div className="flex items-start space-x-3">
                 <div className="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mt-1">
                   <Check className="w-4 h-4 text-blue-600" />
@@ -178,7 +177,7 @@ function AppInterfaceSection({ scrollToTop }) {
                   <p className="text-gray-600 text-sm">One-click installation directly in your admin</p>
                 </div>
               </div>
-              
+
               <div className="flex items-center space-x-4">
                 <div className="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center font-semibold">
                   2
@@ -188,7 +187,7 @@ function AppInterfaceSection({ scrollToTop }) {
                   <p className="text-gray-600 text-sm">Select from BOGO, volume discounts, or bundles</p>
                 </div>
               </div>
-              
+
               <div className="flex items-center space-x-4">
                 <div className="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center font-semibold">
                   3
@@ -199,7 +198,7 @@ function AppInterfaceSection({ scrollToTop }) {
                 </div>
               </div>
             </div>
-            
+
             <div className="mt-6 p-4 bg-white rounded-lg">
               <div className="flex items-center space-x-2 mb-2">
                 <Clock className="w-4 h-4 text-green-600" />
@@ -216,7 +215,7 @@ function AppInterfaceSection({ scrollToTop }) {
           <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
             See how easy it is to manage discount campaigns with our intuitive Shopify app interface.
           </p>
-          <button 
+          <button
             onClick={scrollToTop}
             className="bg-blue-600 text-white px-8 py-3 text-lg rounded-lg font-semibold hover:bg-blue-700 transition-colors"
           >

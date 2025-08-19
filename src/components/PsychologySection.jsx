@@ -6,9 +6,9 @@ import React from 'react';
 import { Brain, BarChart3, Target, Clock, Zap, TrendingUp } from 'lucide-react';
 
 // Placeholder images for timer examples
-const timerTeal = "https://via.placeholder.com/400x80/0891b2/ffffff?text=Timer+Teal";
-const timerOrange = "https://via.placeholder.com/400x80/ea580c/ffffff?text=Timer+Orange";
-const timerDark = "https://via.placeholder.com/400x80/1f2937/ffffff?text=Timer+Dark";
+const timerTeal = "../teal-timer.png";
+const timerOrange = "../sunset-timer.png";
+const timerDark = "../neon-timer.png";
 
 function PsychologySection() {
   return (

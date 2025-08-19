@@ -15,7 +15,7 @@ function CTASection({ scrollToTop }) {
           >
             Start Free Trial
           </button>
-          <button className="border-2 border-gray-300 text-gray-700 px-8 py-3 text-lg rounded-lg font-semibold hover:bg-gray-50 transition-colors">
+          <button className="border-2 border-gray-300 text-gray-700 px-8 py-3 text-lg rounded-lg font-semibold hover:bg-gray-50 transition-colors view-demo-btn">
             Schedule Demo
           </button>
         </div>

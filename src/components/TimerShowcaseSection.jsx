@@ -6,12 +6,12 @@ import React from 'react';
 import { Palette, Timer, Users, TrendingUp, Check } from 'lucide-react';
 
 // Placeholder images for timer examples
-const timerTeal = "https://via.placeholder.com/400x80/0891b2/ffffff?text=Timer+Teal";
-const timerOrange = "https://via.placeholder.com/400x80/ea580c/ffffff?text=Timer+Orange";
-const timerDark = "https://via.placeholder.com/400x80/1f2937/ffffff?text=Timer+Dark";
-const timerRed = "https://via.placeholder.com/400x80/dc2626/ffffff?text=Timer+Red";
-const timerNavy = "https://via.placeholder.com/400x80/1e40af/ffffff?text=Timer+Navy";
-const timerBrown = "https://via.placeholder.com/400x80/92400e/ffffff?text=Timer+Brown";
+const timerTeal = "../teal-timer.png";
+const timerOrange = "../sunset-timer.png";
+const timerDark = "../neon-timer.png";
+const timerRed = "../rose-timer-big.png";
+const timerNavy = "../dark-timer-big.png";
+const timerBrown = "../gold-timer-big.png";
 
 function TimerShowcaseSection({ scrollToTop }) {
   return (

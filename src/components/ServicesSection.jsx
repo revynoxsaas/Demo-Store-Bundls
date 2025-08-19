@@ -108,7 +108,7 @@ function ServicesSection() {
           <p className="text-gray-300 mb-8 max-w-2xl mx-auto">
             Let our team of experts help you build a powerful Shopify store that drives sales and grows your brand. Get in touch today to discuss your project.
           </p>
-          <button className="bg-white text-gray-900 px-8 py-3 text-lg rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+          <button className="bg-white text-gray-900 px-8 py-3 text-lg rounded-lg font-semibold hover:bg-gray-100 transition-colors services-cta-btn">
             Get in Touch
           </button>
         </div>

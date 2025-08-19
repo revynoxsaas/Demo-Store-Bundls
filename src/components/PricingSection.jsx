@@ -46,7 +46,7 @@ function PricingSection({ scrollToTop }) {
             </ul>
             <button 
               onClick={scrollToTop}
-              className="w-full border-2 border-gray-300 text-gray-700 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors"
+              className="w-full border-2 border-gray-300 text-gray-700 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors free-plan-btn"
             >
               Get Started Free
             </button>
